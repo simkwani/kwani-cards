@@ -1,0 +1,37 @@
+name: KWANI MAG 예약 게시
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "점검만 하기 (게시 안 함)"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: kwani-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: 예약된 게시물 올리기
+        env:
+          KWANI_MAG_TOKEN: ${{ secrets.KWANI_MAG_TOKEN }}
+          KWANI_MAG_IG_ID: "17841477557996014"  # kwani.mag 인스타 계정 번호 (비밀 아님)
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
+        run: python3 scripts/ci_publish.py
+      - name: 결과 기록
+        run: |
+          if ! git diff --quiet queue/queue.json; then
+            git config user.name "kwani-bot"
+            git config user.email "kwani-bot@users.noreply.github.com"
+            git add queue/queue.json
+            git commit -m "게시 상태 기록"
+            git pull --rebase origin main
+            git push
+          fi
