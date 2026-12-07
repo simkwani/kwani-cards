@@ -1,121 +1,130 @@
 {
-  "account": "kwani.mag",
-  "items": [
-    {
-      "id": "W50-2026-12-07_새치",
-      "title": "새치, 뽑지 마세요",
-      "publish_at": "2026-12-07T12:10:00+09:00",
-      "status": "published",
-      "urls": [
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/79da315628e744b3b46ee917e119010d470e6017/kwani_mag/w50-gray-hair/card_01.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/0e0803df2fed830fb537c74723d0adc23faef0ca/kwani_mag/w50-gray-hair/card_02.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/efc7c5dab346109084fad6be19dda75d8e904248/kwani_mag/w50-gray-hair/card_03.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/1e69fed756bd94a93ad799e10aec28e0fd58360e/kwani_mag/w50-gray-hair/card_04.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/5453c16ff666ac093f668b5614bd5c4e23dfb691/kwani_mag/w50-gray-hair/card_05.jpg"
-      ],
-      "caption": "새치, 뽑지 마세요\n\n거울 보다가 흰머리 하나 보이면\n일단 손부터 가죠\n그런데 뽑을수록 손해입니다\n\n✔️ 뽑는다고 더 나진 않음\n· 한 가닥 뽑는다고\n  주변까지 하얘지진 않아요\n· 다시 나도 같은 흰색으로 납니다\n\n✔️ 진짜 문제는 습관\n· 같은 자리를 계속 뽑으면\n  모낭이 손상될 수 있어요\n· 심하면 그 자리엔 아예 안 남\n\n✔️ 이렇게 하세요\n· 몇 가닥 → 가위로 뿌리 가까이 컷\n· 많아지면 → 염색이 깔끔\n· 염색 후 따갑거나 진물 나면 중단\n\n샵에서 보면 뽑은 자리에서\n짧게 다시 올라온 새치가\n삐죽 서서 더 티 나는 경우가 많아요😅\n\n저장해두고 거울 앞에서 꺼내보세요✌🏻",
-      "hashtags": "#새치 #흰머리 #새치관리 #남자머리 #남자그루밍",
-      "approved": "2026-12-06 대표님 채팅 승인",
-      "note": "GitHub 토큰 만료로 실패 → 맥북 publish.py로 수동 게시(2026-12-07 13:2x)",
-      "permalink": "https://www.instagram.com/p/Dgoj1v4DyY2/",
-      "posted_at": "2026-12-07T04:23:13+00:00"
-    },
-    {
-      "id": "W50-2026-12-08_세안",
-      "title": "세안, 하루 두 번이면 끝",
-      "publish_at": "2026-12-08T12:10:00+09:00",
-      "status": "scheduled",
-      "urls": [
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/67cfaaac17bad07c231a53ea4a130430966b6f87/kwani_mag/w50-face-wash/card_01.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/f9b22743085552fa455e4b9500425758ad8a103b/kwani_mag/w50-face-wash/card_02.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/b0ac6201646c64a551ff1f139633598b1a150b47/kwani_mag/w50-face-wash/card_03.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/fa6cbb3815e0fc1293b7a13701713117cf380380/kwani_mag/w50-face-wash/card_04.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/319bdeb98c5be2d6c510c9612bddce54e09824a6/kwani_mag/w50-face-wash/card_05.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/e7eb7f659d5280d33ff5c75e3807e17ec0ddbb61/kwani_mag/w50-face-wash/card_06.jpg"
-      ],
-      "caption": "세안, 하루 두 번이면 끝\n\n겨울에 세수하고 나면\n얼굴이 바로 당기죠\n대부분 너무 자주, 너무 뜨겁게\n씻어서 그렇습니다\n\n✔️ 횟수\n· 아침·저녁 2번이면 충분\n· 운동해서 땀 흘렸으면 한 번 더\n\n✔️ 방법\n· 미지근한 물\n· 순한 세안제를 손끝으로 살살\n· 수건은 문지르지 말고 톡톡\n\n✔️ 끝나고\n· 당기면 바로 보습제 한 겹\n\n세안제는 향료 없는 순한 크림형이\n겨울에 편해요\n저는 세타필 젠틀 스킨 클렌저를 골랐습니다 (대가 없이 고른 제품)\n\n손님들 보면 세수 박박 하는 분들이\n제일 당긴다고 하세요🧼\n\n저장해두고 오늘 밤 세수할 때 꺼내보세요✌🏻",
-      "hashtags": "#세안법 #겨울피부 #남자스킨케어 #세안제추천 #남자그루밍",
-      "approved": "2026-12-06 대표님 채팅 승인"
-    },
-    {
-      "id": "W50-2026-12-09_머리빠짐",
-      "title": "머리 빠짐, 하루 100가닥까진 정상",
-      "publish_at": "2026-12-09T12:10:00+09:00",
-      "status": "scheduled",
-      "urls": [
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/bf865dd943c1f3f537fa10f47cf890f6c98fa648/kwani_mag/w50-hair-shedding/card_01.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/ecbdb0745585194ea32b7b24c2fa9044d5bee82a/kwani_mag/w50-hair-shedding/card_02.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/cbb4b4f0970c47755b66b749dde795e844840296/kwani_mag/w50-hair-shedding/card_03.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/1a4acbddaacf35fd4ddaca677d360ccf3fde78f5/kwani_mag/w50-hair-shedding/card_04.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/28777a2444bb995a0cfee84d89b40fa0819f0b93/kwani_mag/w50-hair-shedding/card_05.jpg"
-      ],
-      "caption": "머리 빠짐, 하루 100가닥까진 정상\n\n샤워하고 배수구 보면\n심장 내려앉죠\n그런데 하루 50~100가닥은\n원래 빠지는 양입니다\n\n✔️ 왜 빠지냐면\n· 머리카락도 자라고 쉬고 빠지는\n  주기가 있어요\n· 빠진 자리엔 새 머리가 다시 남\n\n✔️ 이럴 땐 피부과\n· 빠지는 양이 확 늘어 몇 주째 계속\n· 정수리·앞머리가 눈에 띄게 가늘어짐\n\n✔️ 체크하는 법\n· 가닥 수 세지 말고\n· 한 달 간격으로 같은 각도 사진\n\n샵에서 손님 머리 자르다 보면\n정수리 밀도가 제일 먼저 보여요👀\n\n저장해두고 샤워 후 불안할 때 꺼내보세요✌🏻",
-      "hashtags": "#머리빠짐 #탈모초기증상 #탈모 #두피관리 #남자그루밍",
-      "approved": "2026-12-06 대표님 채팅 승인"
-    },
-    {
-      "id": "W50-2026-12-10_입냄새",
-      "title": "입냄새, 겨울에 더 납니다",
-      "publish_at": "2026-12-10T08:20:00+09:00",
-      "status": "scheduled",
-      "urls": [
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/2c145bffc7b72656da10e42db097bf9bfd6e02a7/kwani_mag/w50-bad-breath/card_01.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/4410d2b0e30c602da581ed82f8cf2f3d326aa439/kwani_mag/w50-bad-breath/card_02.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/df1dbc5c80f12617682771166370e66370d85f96/kwani_mag/w50-bad-breath/card_03.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/73acc764f86aaf628af06ed6a09881eafa4a338b/kwani_mag/w50-bad-breath/card_04.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/124aa4d31f32f9889f75add83827fa8ebf8d9555/kwani_mag/w50-bad-breath/card_05.jpg"
-      ],
-      "caption": "입냄새, 겨울에 더 납니다\n\n송년회 시즌이라\n가까이서 얘기할 일 많죠\n겨울엔 입이 말라서\n냄새가 더 진해집니다\n\n✔️ 원인\n· 입냄새의 85~90%는 입속 문제\n· 치아·잇몸·혀에 낀 세균이 범인\n\n✔️ 겨울에 심해지는 이유\n· 건조한 공기, 난방, 술자리\n· 침이 줄면 세균이 늘어요\n\n✔️ 기본 루틴\n· 양치 + 혀 닦기 + 치실\n· 물은 자주 조금씩\n\n✔️ 그래도 계속되면\n· 치과 먼저, 필요하면 내과·이비인후과\n\n바버는 손님 얼굴 바로 옆에서\n일하는 직업이라\n이건 진짜 신경 씁니다😅\n\n저장해두고 술자리 다음 날 꺼내보세요✌🏻",
-      "hashtags": "#입냄새 #구취 #입냄새제거 #겨울관리 #남자그루밍",
-      "approved": "2026-12-06 대표님 채팅 승인"
-    },
-    {
-      "id": "W50-2026-12-11_연말커트",
-      "title": "연말 약속 머리, 1~2주 전에 자르세요",
-      "publish_at": "2026-12-11T12:10:00+09:00",
-      "status": "scheduled",
-      "urls": [
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/abac4b3e461ea66a65f911c34e21dee8533304c7/kwani_mag/w50-year-end-cut/card_01.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/221a4dc887df05d11f483fc33128005acad510f7/kwani_mag/w50-year-end-cut/card_02.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/b267e1c3e9ad638828fb079f27f286600c21fe3c/kwani_mag/w50-year-end-cut/card_03.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/c035b67bf4b7859fceae5756870f3b54f4e6829c/kwani_mag/w50-year-end-cut/card_04.jpg"
-      ],
-      "caption": "연말 약속 머리, 1~2주 전에 자르세요\n\n송년회·소개팅 전날\n급하게 자르러 오는 분 많은데\n솔직히 전날은 너무 티 납니다\n\n✔️ 머리 자라는 속도\n· 한 달에 약 1cm\n· 하루 0.3~0.4mm 정도\n\n✔️ 바버가 보는 베스트 타이밍\n· 갓 자른 머리 → 옆·뒤 라인이 너무 선명\n· 1~2주 뒤 → 자연스럽게 내려앉음\n\n✔️ 그래서\n· 중요한 날 기준 1~2주 전에 커트\n· 그날 제일 자연스러운 머리로 가기\n\n전날 자른 머리는 본인만 모르고\n다 압니다ㅋ😎\n\n저장해두고 약속 잡히면 꺼내보세요✌🏻",
-      "hashtags": "#남자커트 #남자머리 #연말헤어 #바버샵 #남자그루밍",
-      "approved": "2026-12-06 대표님 채팅 승인"
-    },
-    {
-      "id": "W50-2026-12-12_스키장선크림",
-      "title": "스키장 가기 전, 선크림부터",
-      "publish_at": "2026-12-12T21:00:00+09:00",
-      "status": "scheduled",
-      "urls": [
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/26eb0eb4b0c6311e37fb5c394916b21c158bcfb8/kwani_mag/w50-ski-sunscreen/card_01.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/c62db96a65e150c80097f1419417ba6233fb2ecd/kwani_mag/w50-ski-sunscreen/card_02.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/b23203c10f1e1cc8c372ba8c4ecfbcfb12023796/kwani_mag/w50-ski-sunscreen/card_03.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/a054c66403885113121af1f9b4f1093378a5ed4f/kwani_mag/w50-ski-sunscreen/card_04.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/9be4eee673452736d267c926a9a59cf7e7092dce/kwani_mag/w50-ski-sunscreen/card_05.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/2709a2bc41d33183a79dd3f01e13aab2bc00e4ea/kwani_mag/w50-ski-sunscreen/card_06.jpg"
-      ],
-      "caption": "스키장 가기 전, 선크림부터\n\n겨울이라 선크림 안 챙기는 분 많죠\n그런데 스키장은\n여름보다 더 탈 수 있습니다\n\n✔️ 왜 더 타냐면\n· 눈이 자외선을 최대 80% 반사\n· 위에서 한 번, 아래에서 한 번\n· 흐린 날에도 구름을 뚫어요\n\n✔️ 고르는 기준\n· SPF 30 이상, 가능하면 50\n· UVA·UVB 둘 다 막는 제품\n· 땀·눈 닿는 스키장엔 워터프루프가 유리\n\n✔️ 바르는 법\n· 나가기 15분 전\n· 2시간마다 덧바르기\n· 땀 흘렸거나 닦였으면 바로 다시\n· 귀·코끝까지\n\n추천은 2개예요\n· 스키장 → 아넷사 스킨케어 밀크 (워터프루프, 대가 없이 고른 제품)\n  향·알코올이 있어서 예민하면 팔 안쪽에 먼저 테스트하세요\n· 평소·출근 → 닥터지 브라이트닝 업 선 플러스\n  제가 직접 즐겨 쓰는 제품이에요. 안 끈적여서 손이 자주 가요 (협찬 아님)\n  워터프루프는 아니라서 더 자주 덧발라 주세요\n\n스키 다녀온 손님들 보면\n고글 자국대로 타 있어요🏂\n\n저장해두고 스키장 가기 전에 꺼내보세요✌🏻",
-      "hashtags": "#스키장선크림 #선크림추천 #겨울자외선 #남자선크림 #남자그루밍",
-      "approved": "2026-12-06 대표님 채팅 승인"
-    },
-    {
-      "id": "W50-2026-12-13_눈썹정리",
-      "title": "남자 눈썹, 다듬지 말고 정리만",
-      "publish_at": "2026-12-13T21:00:00+09:00",
-      "status": "scheduled",
-      "urls": [
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/25e45ffe5c61cad20d82ec18b0d47dd34abf8717/kwani_mag/w50-eyebrow-trim/card_01.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/ed9ab8130cb8a6755ca56c0cd346e3cf9b80c727/kwani_mag/w50-eyebrow-trim/card_02.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/3e82428a1123d7b21dca783b399faa2a2c6cab9e/kwani_mag/w50-eyebrow-trim/card_03.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/f035ff7a464c335c94ea510335c5d585faf746df/kwani_mag/w50-eyebrow-trim/card_04.jpg",
-        "https://raw.githubusercontent.com/simkwani/kwani-cards/05ec1076a7d6e1cc8608f010195b27bb32a4d6c4/kwani_mag/w50-eyebrow-trim/card_05.jpg"
-      ],
-      "caption": "남자 눈썹, 다듬지 말고 정리만\n\n요즘 올리브영 남성 매장엔\n눈썹 관리 용품 체험 공간까지 있을 정도로\n눈썹 신경 쓰는 남자 많아졌죠\n그런데 다듬다가 망하는 경우가 더 많습니다\n\n✔️ 원칙\n· 원래 모양 그대로\n· 위쪽 라인은 건드리지 않기\n· 아래쪽 튀는 잔털만\n\n✔️ 방법\n· 눈썹 빗으로 위로 빗어 올리고\n· 선 밖으로 나온 긴 털만\n  작은 가위로 컷\n\n✔️ 주의\n· 한 번에 많이 밀거나 뽑지 않기\n· 조금씩 자르는 게 실수가 적어요\n\n손님들 보면 너무 얇게 만들어서\n오시는 분이 제일 많아요🤦🏻\n\n저장해두고 거울 앞에서 꺼내보세요✌🏻",
-      "hashtags": "#남자눈썹 #눈썹정리 #남자눈썹정리 #눈썹가위 #남자그루밍",
-      "approved": "2026-12-06 대표님 채팅 승인"
-    }
-  ]
+ "account": "kwani.mag",
+ "items": [
+  {
+   "id": "W50-2026-12-07_새치",
+   "title": "새치, 뽑지 마세요",
+   "publish_at": "2026-12-07T12:10:00+09:00",
+   "status": "published",
+   "urls": [
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/79da315628e744b3b46ee917e119010d470e6017/kwani_mag/w50-gray-hair/card_01.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/0e0803df2fed830fb537c74723d0adc23faef0ca/kwani_mag/w50-gray-hair/card_02.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/efc7c5dab346109084fad6be19dda75d8e904248/kwani_mag/w50-gray-hair/card_03.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/1e69fed756bd94a93ad799e10aec28e0fd58360e/kwani_mag/w50-gray-hair/card_04.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/5453c16ff666ac093f668b5614bd5c4e23dfb691/kwani_mag/w50-gray-hair/card_05.jpg"
+   ],
+   "caption": "새치, 뽑지 마세요\n\n거울 보다가 흰머리 하나 보이면\n일단 손부터 가죠\n그런데 뽑을수록 손해입니다\n\n✔️ 뽑는다고 더 나진 않음\n· 한 가닥 뽑는다고\n  주변까지 하얘지진 않아요\n· 다시 나도 같은 흰색으로 납니다\n\n✔️ 진짜 문제는 습관\n· 같은 자리를 계속 뽑으면\n  모낭이 손상될 수 있어요\n· 심하면 그 자리엔 아예 안 남\n\n✔️ 이렇게 하세요\n· 몇 가닥 → 가위로 뿌리 가까이 컷\n· 많아지면 → 염색이 깔끔\n· 염색 후 따갑거나 진물 나면 중단\n\n샵에서 보면 뽑은 자리에서\n짧게 다시 올라온 새치가\n삐죽 서서 더 티 나는 경우가 많아요😅\n\n저장해두고 거울 앞에서 꺼내보세요✌🏻",
+   "hashtags": "#새치 #흰머리 #새치관리 #남자머리 #남자그루밍",
+   "approved": "2026-12-06 대표님 채팅 승인",
+   "note": "GitHub 토큰 만료로 실패 → 맥북 publish.py로 수동 게시(2026-12-07 13:2x)",
+   "permalink": "https://www.instagram.com/p/Dgoj1v4DyY2/",
+   "posted_at": "2026-12-07T04:23:13+00:00"
+  },
+  {
+   "id": "W50-2026-12-08_세안",
+   "title": "세안, 하루 두 번이면 끝",
+   "publish_at": "2026-12-08T12:10:00+09:00",
+   "status": "scheduled",
+   "urls": [
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/67cfaaac17bad07c231a53ea4a130430966b6f87/kwani_mag/w50-face-wash/card_01.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/f9b22743085552fa455e4b9500425758ad8a103b/kwani_mag/w50-face-wash/card_02.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/b0ac6201646c64a551ff1f139633598b1a150b47/kwani_mag/w50-face-wash/card_03.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/fa6cbb3815e0fc1293b7a13701713117cf380380/kwani_mag/w50-face-wash/card_04.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/319bdeb98c5be2d6c510c9612bddce54e09824a6/kwani_mag/w50-face-wash/card_05.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/e7eb7f659d5280d33ff5c75e3807e17ec0ddbb61/kwani_mag/w50-face-wash/card_06.jpg"
+   ],
+   "caption": "세안, 하루 두 번이면 끝\n\n겨울에 세수하고 나면\n얼굴이 바로 당기죠\n대부분 너무 자주, 너무 뜨겁게\n씻어서 그렇습니다\n\n✔️ 횟수\n· 아침·저녁 2번이면 충분\n· 운동해서 땀 흘렸으면 한 번 더\n\n✔️ 방법\n· 미지근한 물\n· 순한 세안제를 손끝으로 살살\n· 수건은 문지르지 말고 톡톡\n\n✔️ 끝나고\n· 당기면 바로 보습제 한 겹\n\n세안제는 향료 없는 순한 크림형이\n겨울에 편해요\n저는 세타필 젠틀 스킨 클렌저를 골랐습니다 (대가 없이 고른 제품)\n\n손님들 보면 세수 박박 하는 분들이\n제일 당긴다고 하세요🧼\n\n저장해두고 오늘 밤 세수할 때 꺼내보세요✌🏻",
+   "hashtags": "#세안법 #겨울피부 #남자스킨케어 #세안제추천 #남자그루밍",
+   "approved": "2026-12-06 대표님 채팅 승인",
+   "type": "reel",
+   "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/c084cc9ffe064894f67331232432223dd6142fd7/kwani_mag/w50-face-wash/reel.mp4",
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)"
+  },
+  {
+   "id": "W50-2026-12-09_머리빠짐",
+   "title": "머리 빠짐, 하루 100가닥까진 정상",
+   "publish_at": "2026-12-09T12:10:00+09:00",
+   "status": "scheduled",
+   "urls": [
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/bf865dd943c1f3f537fa10f47cf890f6c98fa648/kwani_mag/w50-hair-shedding/card_01.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/ecbdb0745585194ea32b7b24c2fa9044d5bee82a/kwani_mag/w50-hair-shedding/card_02.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/cbb4b4f0970c47755b66b749dde795e844840296/kwani_mag/w50-hair-shedding/card_03.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/1a4acbddaacf35fd4ddaca677d360ccf3fde78f5/kwani_mag/w50-hair-shedding/card_04.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/28777a2444bb995a0cfee84d89b40fa0819f0b93/kwani_mag/w50-hair-shedding/card_05.jpg"
+   ],
+   "caption": "머리 빠짐, 하루 100가닥까진 정상\n\n샤워하고 배수구 보면\n심장 내려앉죠\n그런데 하루 50~100가닥은\n원래 빠지는 양입니다\n\n✔️ 왜 빠지냐면\n· 머리카락도 자라고 쉬고 빠지는\n  주기가 있어요\n· 빠진 자리엔 새 머리가 다시 남\n\n✔️ 이럴 땐 피부과\n· 빠지는 양이 확 늘어 몇 주째 계속\n· 정수리·앞머리가 눈에 띄게 가늘어짐\n\n✔️ 체크하는 법\n· 가닥 수 세지 말고\n· 한 달 간격으로 같은 각도 사진\n\n샵에서 손님 머리 자르다 보면\n정수리 밀도가 제일 먼저 보여요👀\n\n저장해두고 샤워 후 불안할 때 꺼내보세요✌🏻",
+   "hashtags": "#머리빠짐 #탈모초기증상 #탈모 #두피관리 #남자그루밍",
+   "approved": "2026-12-06 대표님 채팅 승인"
+  },
+  {
+   "id": "W50-2026-12-10_입냄새",
+   "title": "입냄새, 겨울에 더 납니다",
+   "publish_at": "2026-12-10T08:20:00+09:00",
+   "status": "scheduled",
+   "urls": [
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/2c145bffc7b72656da10e42db097bf9bfd6e02a7/kwani_mag/w50-bad-breath/card_01.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/4410d2b0e30c602da581ed82f8cf2f3d326aa439/kwani_mag/w50-bad-breath/card_02.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/df1dbc5c80f12617682771166370e66370d85f96/kwani_mag/w50-bad-breath/card_03.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/73acc764f86aaf628af06ed6a09881eafa4a338b/kwani_mag/w50-bad-breath/card_04.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/124aa4d31f32f9889f75add83827fa8ebf8d9555/kwani_mag/w50-bad-breath/card_05.jpg"
+   ],
+   "caption": "입냄새, 겨울에 더 납니다\n\n송년회 시즌이라\n가까이서 얘기할 일 많죠\n겨울엔 입이 말라서\n냄새가 더 진해집니다\n\n✔️ 원인\n· 입냄새의 85~90%는 입속 문제\n· 치아·잇몸·혀에 낀 세균이 범인\n\n✔️ 겨울에 심해지는 이유\n· 건조한 공기, 난방, 술자리\n· 침이 줄면 세균이 늘어요\n\n✔️ 기본 루틴\n· 양치 + 혀 닦기 + 치실\n· 물은 자주 조금씩\n\n✔️ 그래도 계속되면\n· 치과 먼저, 필요하면 내과·이비인후과\n\n바버는 손님 얼굴 바로 옆에서\n일하는 직업이라\n이건 진짜 신경 씁니다😅\n\n저장해두고 술자리 다음 날 꺼내보세요✌🏻",
+   "hashtags": "#입냄새 #구취 #입냄새제거 #겨울관리 #남자그루밍",
+   "approved": "2026-12-06 대표님 채팅 승인",
+   "type": "reel",
+   "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/851b7667c12bae87e999f5a5d268f4a663fa0bda/kwani_mag/w50-bad-breath/reel.mp4",
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)"
+  },
+  {
+   "id": "W50-2026-12-11_연말커트",
+   "title": "연말 약속 머리, 1~2주 전에 자르세요",
+   "publish_at": "2026-12-11T12:10:00+09:00",
+   "status": "scheduled",
+   "urls": [
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/abac4b3e461ea66a65f911c34e21dee8533304c7/kwani_mag/w50-year-end-cut/card_01.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/221a4dc887df05d11f483fc33128005acad510f7/kwani_mag/w50-year-end-cut/card_02.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/b267e1c3e9ad638828fb079f27f286600c21fe3c/kwani_mag/w50-year-end-cut/card_03.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/c035b67bf4b7859fceae5756870f3b54f4e6829c/kwani_mag/w50-year-end-cut/card_04.jpg"
+   ],
+   "caption": "연말 약속 머리, 1~2주 전에 자르세요\n\n송년회·소개팅 전날\n급하게 자르러 오는 분 많은데\n솔직히 전날은 너무 티 납니다\n\n✔️ 머리 자라는 속도\n· 한 달에 약 1cm\n· 하루 0.3~0.4mm 정도\n\n✔️ 바버가 보는 베스트 타이밍\n· 갓 자른 머리 → 옆·뒤 라인이 너무 선명\n· 1~2주 뒤 → 자연스럽게 내려앉음\n\n✔️ 그래서\n· 중요한 날 기준 1~2주 전에 커트\n· 그날 제일 자연스러운 머리로 가기\n\n전날 자른 머리는 본인만 모르고\n다 압니다ㅋ😎\n\n저장해두고 약속 잡히면 꺼내보세요✌🏻",
+   "hashtags": "#남자커트 #남자머리 #연말헤어 #바버샵 #남자그루밍",
+   "approved": "2026-12-06 대표님 채팅 승인"
+  },
+  {
+   "id": "W50-2026-12-12_스키장선크림",
+   "title": "스키장 가기 전, 선크림부터",
+   "publish_at": "2026-12-12T21:00:00+09:00",
+   "status": "scheduled",
+   "urls": [
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/26eb0eb4b0c6311e37fb5c394916b21c158bcfb8/kwani_mag/w50-ski-sunscreen/card_01.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/c62db96a65e150c80097f1419417ba6233fb2ecd/kwani_mag/w50-ski-sunscreen/card_02.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/b23203c10f1e1cc8c372ba8c4ecfbcfb12023796/kwani_mag/w50-ski-sunscreen/card_03.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/a054c66403885113121af1f9b4f1093378a5ed4f/kwani_mag/w50-ski-sunscreen/card_04.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/9be4eee673452736d267c926a9a59cf7e7092dce/kwani_mag/w50-ski-sunscreen/card_05.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/2709a2bc41d33183a79dd3f01e13aab2bc00e4ea/kwani_mag/w50-ski-sunscreen/card_06.jpg"
+   ],
+   "caption": "스키장 가기 전, 선크림부터\n\n겨울이라 선크림 안 챙기는 분 많죠\n그런데 스키장은\n여름보다 더 탈 수 있습니다\n\n✔️ 왜 더 타냐면\n· 눈이 자외선을 최대 80% 반사\n· 위에서 한 번, 아래에서 한 번\n· 흐린 날에도 구름을 뚫어요\n\n✔️ 고르는 기준\n· SPF 30 이상, 가능하면 50\n· UVA·UVB 둘 다 막는 제품\n· 땀·눈 닿는 스키장엔 워터프루프가 유리\n\n✔️ 바르는 법\n· 나가기 15분 전\n· 2시간마다 덧바르기\n· 땀 흘렸거나 닦였으면 바로 다시\n· 귀·코끝까지\n\n추천은 2개예요\n· 스키장 → 아넷사 스킨케어 밀크 (워터프루프, 대가 없이 고른 제품)\n  향·알코올이 있어서 예민하면 팔 안쪽에 먼저 테스트하세요\n· 평소·출근 → 닥터지 브라이트닝 업 선 플러스\n  제가 직접 즐겨 쓰는 제품이에요. 안 끈적여서 손이 자주 가요 (협찬 아님)\n  워터프루프는 아니라서 더 자주 덧발라 주세요\n\n스키 다녀온 손님들 보면\n고글 자국대로 타 있어요🏂\n\n저장해두고 스키장 가기 전에 꺼내보세요✌🏻",
+   "hashtags": "#스키장선크림 #선크림추천 #겨울자외선 #남자선크림 #남자그루밍",
+   "approved": "2026-12-06 대표님 채팅 승인",
+   "type": "reel",
+   "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/251bd7c0629a59ac3719c24097b80e73924416fa/kwani_mag/w50-ski-sunscreen/reel.mp4",
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)"
+  },
+  {
+   "id": "W50-2026-12-13_눈썹정리",
+   "title": "남자 눈썹, 다듬지 말고 정리만",
+   "publish_at": "2026-12-13T21:00:00+09:00",
+   "status": "scheduled",
+   "urls": [
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/25e45ffe5c61cad20d82ec18b0d47dd34abf8717/kwani_mag/w50-eyebrow-trim/card_01.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/ed9ab8130cb8a6755ca56c0cd346e3cf9b80c727/kwani_mag/w50-eyebrow-trim/card_02.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/3e82428a1123d7b21dca783b399faa2a2c6cab9e/kwani_mag/w50-eyebrow-trim/card_03.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/f035ff7a464c335c94ea510335c5d585faf746df/kwani_mag/w50-eyebrow-trim/card_04.jpg",
+    "https://raw.githubusercontent.com/simkwani/kwani-cards/05ec1076a7d6e1cc8608f010195b27bb32a4d6c4/kwani_mag/w50-eyebrow-trim/card_05.jpg"
+   ],
+   "caption": "남자 눈썹, 다듬지 말고 정리만\n\n요즘 올리브영 남성 매장엔\n눈썹 관리 용품 체험 공간까지 있을 정도로\n눈썹 신경 쓰는 남자 많아졌죠\n그런데 다듬다가 망하는 경우가 더 많습니다\n\n✔️ 원칙\n· 원래 모양 그대로\n· 위쪽 라인은 건드리지 않기\n· 아래쪽 튀는 잔털만\n\n✔️ 방법\n· 눈썹 빗으로 위로 빗어 올리고\n· 선 밖으로 나온 긴 털만\n  작은 가위로 컷\n\n✔️ 주의\n· 한 번에 많이 밀거나 뽑지 않기\n· 조금씩 자르는 게 실수가 적어요\n\n손님들 보면 너무 얇게 만들어서\n오시는 분이 제일 많아요🤦🏻\n\n저장해두고 거울 앞에서 꺼내보세요✌🏻",
+   "hashtags": "#남자눈썹 #눈썹정리 #남자눈썹정리 #눈썹가위 #남자그루밍",
+   "approved": "2026-12-06 대표님 채팅 승인"
+  }
+ ]
 }
