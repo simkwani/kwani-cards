@@ -1,0 +1,13 @@
+{
+ "valid": true,
+ "expires_at": "2027-02-04",
+ "scopes": [
+  "instagram_basic",
+  "instagram_content_publish",
+  "instagram_manage_comments",
+  "instagram_manage_insights",
+  "pages_read_engagement",
+  "pages_show_list",
+  "public_profile"
+ ]
+}
