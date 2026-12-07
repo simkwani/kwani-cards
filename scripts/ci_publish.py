@@ -107,9 +107,29 @@ def dry_check():
                 print("점검 통과:", item["id"], item["publish_at"])
     print("점검만 했고 게시하지 않았습니다.")
 
+TOKEN_STATUS = os.path.join(os.path.dirname(__file__), "..", "queue", "token_status.json")
+
+def record_token_status():
+    """토큰 값은 남기지 않고 만료일·권한·유효 여부만 기록한다 (Claude가 확인용으로 읽음)."""
+    try:
+        r = call("GET", "debug_token", input_token=TOKEN).get("data", {})
+        exp = r.get("expires_at") or 0
+        st = {"valid": bool(r.get("is_valid")),
+              "expires_at": datetime.datetime.fromtimestamp(exp, datetime.timezone.utc).isoformat()[:10] if exp else "never",
+              "scopes": sorted(r.get("scopes", []))}
+    except Exception as e:
+        st = {"valid": False, "error": str(e)[:200]}
+    old = None
+    try: old = json.load(open(TOKEN_STATUS, encoding="utf-8"))
+    except Exception: pass
+    if old != st:
+        json.dump(st, open(TOKEN_STATUS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("토큰 상태:", st.get("valid"), "만료일", st.get("expires_at"))
+
 def main():
     if not TOKEN or not IG_ID:
         print("KWANI_MAG_TOKEN / KWANI_MAG_IG_ID 가 아직 설정되지 않음 — 아무것도 하지 않음"); return
+    record_token_status()
     if DRY:
         return dry_check()
     q = json.load(open(QUEUE, encoding="utf-8"))
