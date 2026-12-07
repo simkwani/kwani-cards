@@ -27,26 +27,37 @@ def call(method, path, **params):
         err = json.loads(e.read() or b"{}").get("error", {})
         raise RuntimeError(f"API 오류: {err.get('message')} (code {err.get('code')})")
 
-def wait_ready(cid, label):
-    for _ in range(40):
+def wait_ready(cid, label, tries=40, gap=3):
+    for _ in range(tries):
         st = call("GET", cid, fields="status_code").get("status_code")
         if st == "FINISHED":
             return
         if st in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"{label} 처리 실패: {st}")
-        time.sleep(3)
+        time.sleep(gap)
     raise RuntimeError(f"{label} 처리 시간 초과")
 
+def is_reel(item):
+    return item.get("type") == "reel"
+
 def check(item):
-    urls, cap, tags = item["urls"], item["caption"].strip(), re.findall(r"#\S+", item["hashtags"])
-    if not 2 <= len(urls) <= 10: raise RuntimeError("캐러셀은 2~10장")
+    cap, tags = item["caption"].strip(), re.findall(r"#\S+", item["hashtags"])
+    urls = [item["video_url"]] if is_reel(item) else item["urls"]
+    if not is_reel(item) and not 2 <= len(urls) <= 10: raise RuntimeError("캐러셀은 2~10장")
     if len(cap) > 2200: raise RuntimeError("캡션 2200자 초과")
     if re.findall(r"#\S+", cap): raise RuntimeError("캡션에 해시태그 있음")
     if len(tags) != 5: raise RuntimeError(f"해시태그 {len(tags)}개 — 정확히 5개여야 함")
     for u in urls:
         with urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=30) as r:
-            if r.status != 200: raise RuntimeError(f"이미지 주소 오류 {u}")
+            if r.status != 200: raise RuntimeError(f"파일 주소 오류 {u}")
     return urls, cap, tags
+
+def make_reel(video_url, cap):
+    """릴스 컨테이너를 만들고 영상 처리가 끝날 때까지 기다린다 (게시는 하지 않음)."""
+    cid = call("POST", f"{IG_ID}/media", media_type="REELS", video_url=video_url,
+               caption=cap, share_to_feed="true")["id"]
+    wait_ready(cid, "릴스 영상", tries=60, gap=5)
+    return cid
 
 def publish(item):
     me = call("GET", IG_ID, fields="username")
@@ -59,6 +70,15 @@ def publish(item):
     for m in recent:
         if (m.get("caption") or "").strip().startswith(head):
             return m["id"], m.get("permalink"), "already-posted"
+    if is_reel(item):
+        cid = make_reel(urls[0], cap)
+        pub = call("POST", f"{IG_ID}/media_publish", creation_id=cid)["id"]
+        link = call("GET", pub, fields="permalink").get("permalink")
+        try:
+            call("POST", f"{pub}/comments", message=" ".join(tags)); comment = "ok"
+        except RuntimeError as e:
+            comment = f"FAILED: {e}"
+        return pub, link, comment
     kids = []
     for i, u in enumerate(urls, 1):
         cid = call("POST", f"{IG_ID}/media", image_url=u, is_carousel_item="true")["id"]
@@ -79,7 +99,12 @@ def dry_check():
     q = json.load(open(QUEUE, encoding="utf-8"))
     for item in q["items"]:
         if item.get("status") == "scheduled":
-            check(item); print("점검 통과:", item["id"], item["publish_at"])
+            check(item)
+            if is_reel(item):
+                make_reel(item["video_url"], item["caption"].strip())
+                print("점검 통과(릴스 영상 처리 완료, 게시 안 함):", item["id"], item["publish_at"])
+            else:
+                print("점검 통과:", item["id"], item["publish_at"])
     print("점검만 했고 게시하지 않았습니다.")
 
 def main():
