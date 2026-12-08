@@ -24,7 +24,7 @@
    "id": "W50-2026-12-08_세안",
    "title": "세안, 하루 두 번이면 끝",
    "publish_at": "2026-12-08T12:10:00+09:00",
-   "status": "scheduled",
+   "status": "published",
    "urls": [
     "https://raw.githubusercontent.com/simkwani/kwani-cards/67cfaaac17bad07c231a53ea4a130430966b6f87/kwani_mag/w50-face-wash/card_01.jpg",
     "https://raw.githubusercontent.com/simkwani/kwani-cards/f9b22743085552fa455e4b9500425758ad8a103b/kwani_mag/w50-face-wash/card_02.jpg",
@@ -38,7 +38,11 @@
    "approved": "2026-12-06 대표님 채팅 승인",
    "type": "reel",
    "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/c084cc9ffe064894f67331232432223dd6142fd7/kwani_mag/w50-face-wash/reel.mp4",
-   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)"
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)",
+   "media_id": "18123931765945562",
+   "permalink": "https://www.instagram.com/reel/DgrIRbIBAbR/",
+   "comment": "ok",
+   "posted_at": "2026-12-08T04:18:49+00:00"
   },
   {
    "id": "W50-2026-12-09_머리빠짐",
