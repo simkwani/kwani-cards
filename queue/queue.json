@@ -68,7 +68,7 @@
    "id": "W50-2026-12-10_입냄새",
    "title": "입냄새, 겨울에 더 납니다",
    "publish_at": "2026-12-10T08:20:00+09:00",
-   "status": "scheduled",
+   "status": "published",
    "urls": [
     "https://raw.githubusercontent.com/simkwani/kwani-cards/2c145bffc7b72656da10e42db097bf9bfd6e02a7/kwani_mag/w50-bad-breath/card_01.jpg",
     "https://raw.githubusercontent.com/simkwani/kwani-cards/4410d2b0e30c602da581ed82f8cf2f3d326aa439/kwani_mag/w50-bad-breath/card_02.jpg",
@@ -81,7 +81,11 @@
    "approved": "2026-12-06 대표님 채팅 승인",
    "type": "reel",
    "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/851b7667c12bae87e999f5a5d268f4a663fa0bda/kwani_mag/w50-bad-breath/reel.mp4",
-   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)"
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)",
+   "media_id": "18175665160480143",
+   "permalink": "https://www.instagram.com/reel/Dgv0pMQN-w5/",
+   "comment": "ok",
+   "posted_at": "2026-12-10T00:02:47+00:00"
   },
   {
    "id": "W50-2026-12-11_연말커트",
