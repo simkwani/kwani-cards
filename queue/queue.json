@@ -110,7 +110,7 @@
    "id": "W50-2026-12-12_스키장선크림",
    "title": "스키장 가기 전, 선크림부터",
    "publish_at": "2026-12-12T21:00:00+09:00",
-   "status": "scheduled",
+   "status": "published",
    "urls": [
     "https://raw.githubusercontent.com/simkwani/kwani-cards/26eb0eb4b0c6311e37fb5c394916b21c158bcfb8/kwani_mag/w50-ski-sunscreen/card_01.jpg",
     "https://raw.githubusercontent.com/simkwani/kwani-cards/c62db96a65e150c80097f1419417ba6233fb2ecd/kwani_mag/w50-ski-sunscreen/card_02.jpg",
@@ -124,7 +124,11 @@
    "approved": "2026-12-06 대표님 채팅 승인",
    "type": "reel",
    "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/251bd7c0629a59ac3719c24097b80e73924416fa/kwani_mag/w50-ski-sunscreen/reel.mp4",
-   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)"
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시 (2026-12-07 대표님 결정: 화·목·토 릴스)",
+   "media_id": "18000598779111783",
+   "permalink": "https://www.instagram.com/reel/Dg2Qk6Lh2_2/",
+   "comment": "ok",
+   "posted_at": "2026-12-12T12:03:05+00:00"
   },
   {
    "id": "W50-2026-12-13_눈썹정리",
