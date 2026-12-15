@@ -1,7 +1,6 @@
 name: KWANI MAG 예약 게시
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # 자동 실행(schedule) 정지 2026-12-15: 게시는 맥북 launchd(com.kwani.instagram-publish)가 한다. 둘을 같이 켜지 않는다.
   workflow_dispatch:
     inputs:
       dry_run:

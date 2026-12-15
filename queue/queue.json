@@ -154,7 +154,7 @@
    "id": "W51-2026-12-14_얼굴형별머리",
    "title": "같은 머리도 얼굴형 따라 다릅니다",
    "publish_at": "2026-12-14T12:10:00+09:00",
-   "status": "scheduled",
+   "status": "published",
    "urls": [
     "https://raw.githubusercontent.com/simkwani/kwani-cards/8f6fd5eb391a360ee865b1eacbb959e968531456/kwani_mag/w51-face-shape/card_01.jpg",
     "https://raw.githubusercontent.com/simkwani/kwani-cards/64d9527f563873464842049df7566cd7e96a8612/kwani_mag/w51-face-shape/card_02.jpg",
@@ -164,13 +164,18 @@
    ],
    "caption": "같은 머리도 얼굴형 따라 다릅니다\n\n사진이랑 똑같이 잘랐는데\n나한테만 안 어울린다면\n얼굴형부터 봐야 합니다\n\n✔️ 둥근 얼굴\n· 옆 → 짧고 슬림하게\n· 윗머리 → 높이 줘서 세로로 길게\n\n✔️ 긴 얼굴\n· 옆을 바짝 밀면 더 길어 보임\n· 앞머리 가볍게 내려 이마 길이 나누기\n\n✔️ 각진 얼굴\n· 옆·뒤 깔끔하게, 너무 바짝은 X\n· 윗머리 결·가벼운 층으로 부드럽게\n\n✔️ 샵에서 말할 때\n· 사진 한 장 + 내 얼굴형\n· 옆머리 뜨는지, 이마 넓은지까지\n\n손님들 보면 사진만 보여주고\n얼굴형 얘기는 거의 안 하세요😅\n\n저장해두고 샵 가기 전에 꺼내보세요✌🏻",
    "hashtags": "#얼굴형별헤어스타일 #남자머리 #남자헤어스타일 #남자커트 #남자그루밍",
-   "approved": "2026-12-13 대표님 채팅 승인(\"다 업로드되게 예약해줘\")"
+   "approved": "2026-12-13 대표님 채팅 승인(\"다 업로드되게 예약해줘\")",
+   "note": "API 오류: An unknown error has occurred. (code 1)",
+   "media_id": "18213122707373166",
+   "permalink": "https://www.instagram.com/p/Dg6zBSvGBVa/",
+   "comment": "ok",
+   "posted_at": "2026-12-14T06:20:05+00:00"
   },
   {
    "id": "W51-2026-12-15_정수리볼륨",
    "title": "정수리 볼륨, 반대로 말리세요",
    "publish_at": "2026-12-15T12:10:00+09:00",
-   "status": "scheduled",
+   "status": "published",
    "urls": [
     "https://raw.githubusercontent.com/simkwani/kwani-cards/00f2e99d7a024f1ee7c7e26187ae53e99d0ef8f4/kwani_mag/w51-crown-volume/card_01.jpg",
     "https://raw.githubusercontent.com/simkwani/kwani-cards/72ad107d8091b08d1f2d65ea4cbbd9c8eb658a2e/kwani_mag/w51-crown-volume/card_02.jpg",
@@ -183,7 +188,11 @@
    "approved": "2026-12-13 대표님 채팅 승인(\"다 업로드되게 예약해줘\")",
    "type": "reel",
    "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/98e3b12a241fa26c6d59e37dc8aa2396bf30cc95/kwani_mag/w51-crown-volume/reel.mp4",
-   "note": "카드뉴스를 릴스 영상으로 바꿔 게시, 자체 제작 배경음 포함"
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시, 자체 제작 배경음 포함",
+   "media_id": "18152228029493147",
+   "permalink": "https://www.instagram.com/reel/Dg9B-BPBWpQ/",
+   "comment": "ok",
+   "posted_at": "2026-12-15T03:10:06+00:00"
   },
   {
    "id": "W51-2026-12-16_올인원",
