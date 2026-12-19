@@ -264,7 +264,7 @@
    "id": "W51-2026-12-19_실내습도",
    "title": "보습제보다 습도 먼저",
    "publish_at": "2026-12-19T21:00:00+09:00",
-   "status": "scheduled",
+   "status": "published",
    "urls": [
     "https://raw.githubusercontent.com/simkwani/kwani-cards/582291a79d3ea7c796c092c1b6dbef4d9ba1573b/kwani_mag/w51-humidity/card_01.jpg",
     "https://raw.githubusercontent.com/simkwani/kwani-cards/cd4149d06e0f58677ba423809f0c4e15da7479af/kwani_mag/w51-humidity/card_02.jpg",
@@ -277,7 +277,11 @@
    "approved": "2026-12-13 대표님 채팅 승인(\"다 업로드되게 예약해줘\")",
    "type": "reel",
    "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/f3239903d16b4e0ac41feaad3eb9f1247a5fac0a/kwani_mag/w51-humidity/reel.mp4",
-   "note": "카드뉴스를 릴스 영상으로 바꿔 게시, 자체 제작 배경음 포함"
+   "note": "카드뉴스를 릴스 영상으로 바꿔 게시, 자체 제작 배경음 포함",
+   "media_id": "18225387370360999",
+   "permalink": "https://www.instagram.com/reel/DhIRyuyvRQJ/",
+   "comment": "ok",
+   "posted_at": "2026-12-19T12:00:01+00:00"
   },
   {
    "id": "W51-2026-12-20_셀프앞머리",
