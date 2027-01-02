@@ -644,7 +644,7 @@
    "id": "W53-2027-01-02_전기면도기헤드",
    "title": "전기면도기 헤드, 언제 바꾸셨어요?",
    "publish_at": "2027-01-02T21:00:00+09:00",
-   "status": "scheduled",
+   "status": "published",
    "urls": [
     "https://raw.githubusercontent.com/simkwani/kwani-cards/8fd12965a86ccdce1f277902637a494b7dcbcbfd/kwani_mag/w53-shaver-head-v2/card_01.jpg",
     "https://raw.githubusercontent.com/simkwani/kwani-cards/9dc298fd6b83181e2ad3b7f52ce0df35efaa6028/kwani_mag/w53-shaver-head-v2/card_02.jpg",
@@ -657,7 +657,11 @@
    "approved": "2026-12-27 대표님 스레드 승인(\"7개 전부\") / 2026-12-30 보강판 대표님 채팅 승인(\"보강한거 넣어서 만들어서 예약해줘\")",
    "type": "reel",
    "video_url": "https://raw.githubusercontent.com/simkwani/kwani-cards/448ce63cef6d9dbce766c43d11b4218605337713/kwani_mag/w53-shaver-head-v2/reel.mp4",
-   "note": "2026-12-30 전문성 보강판(v2). 메타에도 5분 먼저 예약됨 → 먼저 올라가면 맥북은 건너뜀"
+   "note": "2026-12-30 전문성 보강판(v2). 메타에도 5분 먼저 예약됨 → 먼저 올라가면 맥북은 건너뜀",
+   "media_id": "18168257170507229",
+   "permalink": "https://www.instagram.com/reel/DhsUak2BDid/",
+   "comment": "already-posted",
+   "posted_at": "2027-01-02T12:00:08+00:00"
   },
   {
    "id": "W53-2027-01-03_커트오래가게",
